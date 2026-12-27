@@ -104,7 +104,9 @@ final class SakugaButtonDemoUITests: XCTestCase {
     app.launch()
     XCTAssertTrue(app.buttons["Increase"].waitForExistence(timeout: 8))
     app.buttons["Increase"].tap()
-    XCTAssertTrue(app.staticTexts["[ 05 ]"].waitForExistence(timeout: 4))
+    // The stepper renders its brackets and digits as separate Text views.
+    XCTAssertTrue(app.staticTexts["05"].waitForExistence(timeout: 4), app.debugDescription)
+    XCTAssertEqual(app.buttons["Increase"].value as? String, "5")
   }
 
   func testGalleryNavigation() {

@@ -62,7 +62,14 @@ evolves. The native controls require no services, app credentials or build plugi
 
 ## Try the gallery
 
-Open Examples/SakugaButtonDemo/SakugaButtonDemo.xcodeproj, select SakugaButtonDemo and an iPhone simulator, and press Run. Use All 30 to search, or tap the arrows. Switch between SwiftUI and Original web to compare the same component. Switching pages or renderers resets the example. The web demos can scroll.
+Open Examples/SakugaButtonDemo/SakugaButtonDemo.xcodeproj in Xcode, select
+SakugaButtonDemo and an iPhone simulator or a connected iPhone, choose your
+signing team for a device, and press Run. See
+[Examples/SakugaButtonDemo/README.md](Examples/SakugaButtonDemo/README.md) for
+signing, launch arguments and `./run-demo.sh` commands to build and install on
+a simulator or iPhone. Use All 30 to search, or tap the arrows. Switch between
+SwiftUI and Original web to compare the same component. Switching pages or
+renderers resets the example. The web demos can scroll.
 
 The SwiftUI controls own their layout, accessibility, bindings and gestures. The native effect layers use SwiftUI Canvas and Core Graphics. A local JavaScriptCore context runs the upstream geometry routines, including particle trajectories, smoke and crystals. It has no browser, network connection or HTML. The toggle plays the original painted sheet. Allow room around controls for artwork and avoid clipping the parent. Reduce Motion disables the particle layers.
 

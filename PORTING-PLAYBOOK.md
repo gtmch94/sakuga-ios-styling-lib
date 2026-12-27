@@ -106,6 +106,14 @@ falls through to `default` and silently shows an empty or unrelated page), and
 compare the list with COMPONENT-INVENTORY.md and the page count asserted by the
 gallery UI tests (`/ 30`).
 
+When a control's visible text or accessibility grouping changes, run the full
+gallery UI suite (`Examples/SakugaButtonDemo/run-demo.sh --test`). XCTest matches
+individual SwiftUI `Text` views, so an assertion written for a combined string
+can silently go stale (for example, `[ 05 ]` vs. separate `[`, `05`, `]` views).
+For changes to the demo harness itself, also verify a device build
+(`DEVELOPMENT_TEAM=YOUR_TEAM_ID Examples/SakugaButtonDemo/run-demo.sh --device`)
+because simulator builds skip signing.
+
 The verify-port.py helper proves test execution and resource identity. It does
 not prove pixel or frame parity. Record visual limitations separately.
 
