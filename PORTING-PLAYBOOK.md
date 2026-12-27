@@ -97,6 +97,15 @@ source reference exists. Use the same starting values and viewport for both.
 Inspect the first burst, maximum expansion and settled frame. Capture motion
 when the animation changes.
 
+SESSION_LOG.md preserves older handoffs with previous paths and smaller
+galleries, so its narrative status sections are archival. Verify current
+coverage mechanically before stating it: count `SakugaComponent.allCases`,
+check that every case has an explicit branch in `NativeSample` in
+`Examples/SakugaButtonDemo/Sources/SakugaButtonDemoApp.swift` (a missing branch
+falls through to `default` and silently shows an empty or unrelated page), and
+compare the list with COMPONENT-INVENTORY.md and the page count asserted by the
+gallery UI tests (`/ 30`).
+
 The verify-port.py helper proves test execution and resource identity. It does
 not prove pixel or frame parity. Record visual limitations separately.
 
