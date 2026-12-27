@@ -1,8 +1,15 @@
-# VidQuiz component pilots
+# SakugaSwift contributor guidance
 
-When a SakugaSwift change is part of a VidQuiz pilot, use the sibling
-[VidQuiz playbook](../vidquiz-ios/CardPilot/COMPONENT-PORTING-PLAYBOOK.md)
-and latest [handoff](../vidquiz-ios/CardPilot/SESSION.md).
-Update that playbook at each step when you find a repeatable gap. Put reusable
-controls here and keep quiz-specific behavior in the VidQuiz checkout.
-This workflow applies only to paired VidQuiz work.
+Read PORTING-PLAYBOOK.md before changing a component and COMPONENT-INVENTORY.md
+before choosing a task. This repository is self-contained for library work.
+Do not require a client app checkout, private session document or
+machine-specific path to understand, build or test the package.
+
+Put reusable controls, effect geometry and package tests here. Keep application
+semantics, navigation, network behavior and client-specific fixtures in the
+client repository. Use Examples/SakugaButtonDemo as the visual harness.
+
+At every step, check what a lower-capability contributor could miss. Add a
+concrete verification rule to the playbook when a repeatable gap appears, and
+record the source review, implementation, tests, visual evidence and release
+decision in SESSION_LOG.md.

@@ -1,5 +1,10 @@
 # SakugaSwift
 
+For future library work, start with PORTING-PLAYBOOK.md and
+COMPONENT-INVENTORY.md. They contain the complete component workflow, API
+rules, motion policy, tests, release checks and handoff format. This repository
+is self-contained for package work.
+
 Swift Package for iOS 17+ and macOS 14+. Add this directory as a local package in Xcode. Pick the product that fits your app.
 
 | Product | Swift import | Included |
