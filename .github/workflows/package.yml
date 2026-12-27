@@ -1,0 +1,12 @@
+name: Swift package
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test
+      - run: node Tools/check-effects.mjs
+      - run: xcodebuild -scheme SakugaNative -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build

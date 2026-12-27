@@ -4,3 +4,8 @@ DerivedData/
 xcuserdata/
 *.xcuserstate
 .DS_Store
+
+# Local handoffs and simulator captures
+/SESSION_LOG.md
+/Examples/SakugaButtonDemo/TestArtifacts/
+/Examples/SakugaButtonDemo/simulator-*.png
